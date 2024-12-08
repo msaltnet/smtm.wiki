@@ -1,4 +1,4 @@
-## smtm wiki (ENG)
+## smtm Wiki
 - [Intro](https://github.com/msaltnet/smtm/wiki)
 - [0. How to setup and run](https://github.com/msaltnet/smtm/wiki/0.-How-to-setup-and-run)
 - [1. How to test](https://github.com/msaltnet/smtm/wiki/1.-How-to-test)
@@ -6,9 +6,7 @@
 - [3. Mass‐simulation](https://github.com/msaltnet/smtm/wiki/3.-Mass%E2%80%90simulation)
 - [5. Tips](https://github.com/msaltnet/smtm/wiki/5.-Tips)
 
----
-
-## smtm wiki (KOR)
+## smtm wiki (한글)
 
 - [프로젝트 소개](https://github.com/msaltnet/smtm/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [0. 설치 및 사용 방법](https://github.com/msaltnet/smtm/wiki/0.-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
